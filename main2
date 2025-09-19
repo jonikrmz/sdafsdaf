@@ -1,0 +1,16 @@
+public class Mian {
+    public static void main(String[] args) {
+        int wynik = sumaLiczb(2, 3);
+        System.out.println(wynik);
+    }
+
+    private static int sumaLiczb(int a, int b){
+        return a + b;
+    }
+
+    private static void druga(int a, int b){
+        for(int i = 10; i <=100; i=i+2){
+            System.out.println(i);
+        }
+    }
+}
