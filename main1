@@ -1,0 +1,33 @@
+public class Main2 {
+    public static void main(String[] args) {
+
+         zadanie 1
+        Scanner scanner2 = new Scanner(System.in);
+        System.out.println("Podaj pierwsą liczbe");
+        int perwaya = scanner2.nextInt();
+
+        Scanner scanner3 = new Scanner(System.in);
+        System.out.println("Podaj drugą liczbe");
+        int wtoraya = scanner3.nextInt();
+
+        for (int i = perwaya; i <= wtoraya; i=i+1){
+            System.out.println(i);
+        }
+
+        Scanner scanner4 = new Scanner(System.in);
+        int i = 10;
+
+        do {
+            System.out.println("Podaj liczbę: ");
+            i = scanner4.nextInt();
+        } while (i != 0);
+
+        Random random1 = new Random();
+        int cifra;
+        do{
+            cifra = random1.nextInt(1, 100);
+            System.out.println(cifra);
+        }while(cifra < 50);
+
+    }
+}
